@@ -1,3 +1,5 @@
+![Oracle A1 Free Tier Catcher — automatic retry until A1.Flex capacity is available](assets/banner.svg)
+
 # Oracle A1 Free Tier Catcher
 
 Automatically retries the creation of an Oracle Cloud `VM.Standard.A1.Flex` instance until capacity becomes available.
